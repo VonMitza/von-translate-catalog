@@ -56,8 +56,58 @@
         "size": 82560,
         "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/routine-ro-v1.0/routine-ro-v1.0.zip"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Life is Strange 2 este un joc de aventură despre doi frați care fug de acasă. După un incident tragic, Sean și Daniel Diaz pornesc la drum spre Puerto Lobos, în Mexic, pentru a găsi siguranță.\n\nDrumul lor îi poartă prin locuri precum Seattle, Portland sau California, trecând prin benzinării, păduri și case abandonate. Pe parcurs, Daniel descoperă că are o nouă putere telekinetică, iar Sean trebuie să îi asigure adăpost și să îi învețe ce este bine și ce este rău. În această călătorie plină de pericole, vei întâlni oameni noi și vei trece prin momente de prietenie și uimire.\n\nTu alegi regulile după care trăiesc și decizi dacă puterea lui Daniel trebuie păstrată secretă sau folosită pentru a ajuta. Deciziile tale vor modela destinul fraților Diaz și al tuturor celor pe care îi întâlnești pe drum. Vei experimenta o poveste emoționantă, vizualizată prin texturi pictate de mână și însoțită de o coloană sonoră originală.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "lis2/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "532210"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "life-is-strange-2-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Life is Strange 2",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-30",
+        "version": "1.3"
+      },
+      "package": {
+        "sha256": "d9b9c58af9d75d46e3d4f549a2f835a7bef3726642cea4d55424ad328b1ade04",
+        "size": 3320049,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/life-is-strange-2-ro-v1.3/life-is-strange-2-ro-v1.3.zip"
+      },
+      "released": {
+        "1.3": "2026-12-30T19:48:12.849892Z"
+      }
     }
   ],
   "schema": 1,
-  "updated": "2026-12-30T19:37:47.105598Z"
+  "updated": "2026-12-30T19:48:13.2642675Z"
 }

@@ -13,7 +13,7 @@
         "components": [],
         "contact": "",
         "credits": [],
-        "description": "ROUTINE este un joc first-person horror science-fiction. Te afli pe o bază lunară abandonată, construită pe baza unei viziuni despre viitor din anii '80.\n\nBaza lunară a rămas complet în liniște, transformând explorarea într-o luptă pentru supraviețuire. Vei trece prin sectoare foarte diferite, de la locuințe și stații de tramvai deteriorate, până la un centru comercial abandonat. În timp ce cauți răspunsuri, vei ajunge față în față cu un inamic care este convins că principala amenințare ești chiar tu.\n\nExplorezi mediul și investighezi detaliile pentru a înțelege ce s-a întâmplat înainte să ajungi tu acolo. Folosești instrumentul tău de asistență, C.A.T., pentru a accesa terminale critice, a naviga prin locații și a identifica indicii. Va trebui să alergi, să te ascunzi sau să încerci să te aperi împotriva amenințărilor necunoscute. Jocul te introduce într-o experiență atmosferică, fără marcaje pe hartă, obligându-te să observi totul cu atenție.",
+        "description": "ROUTINE este un horror științifico-fantastic la persoana întâi, pe o bază lunară abandonată care arată ca viitorul imaginat în anii ’80.\n\nBaza a amuțit cu totul, iar tu cauți răspunsuri. Ce începe din curiozitate devine o luptă pentru supraviețuire, față în față cu un dușman convins că adevăratul pericol ești tu. Treci prin locuințe care se degradează, stații de tramvai și un mall părăsit, iar fiecare descoperire duce spre întrebări mai adânci despre ce s-a petrecut înainte să ajungi.\n\nNimic nu îți arată drumul. Încetinești, observi și citești datele găsite ca să afli pe unde mergi mai departe. Te ajută C.A.T., unealta ta de cosmonaut, cu care accesezi terminale, te orientezi și găsești indicii. Când apare pericolul, fugi, te ascunzi sau, în ultimă instanță, încerci să te aperi cu ea.",
         "engine": "unreal",
         "game": {
           "executable": null,
@@ -109,5 +109,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-30T19:48:13.2642675Z"
+  "updated": "2026-12-30T19:48:44.4268224Z"
 }

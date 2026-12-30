@@ -1,5 +1,63 @@
 {
-  "games": [],
+  "games": [
+    {
+      "manifest": {
+        "changelog": [
+          {
+            "changes": [
+              "Prima versiune în Von Translate."
+            ],
+            "version": "1.0"
+          }
+        ],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Horror științifico-fantastic pe o bază lunară abandonată.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Routine/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "606160"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "routine-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "ROUTINE",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [
+          "Meniuri",
+          "subtitrări"
+        ],
+        "translator": "VonMitza",
+        "updated": "2026-12-30",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "59b0c86e65db10d59ddf45f9ab4565dc648bba34b244d0bbf4505afe9429dce6",
+        "size": 82560,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/routine-ro-v1.0/routine-ro-v1.0.zip"
+      }
+    }
+  ],
   "schema": 1,
-  "updated": "2026-12-30T18:02:54.7306912Z"
+  "updated": "2026-12-30T18:02:59.0681603Z"
 }

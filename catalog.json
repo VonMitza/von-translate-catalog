@@ -2188,56 +2188,6 @@
         "components": [],
         "contact": "",
         "credits": [],
-        "description": "No, I'm not a Human este un horror despre paranoia la sfârșitul lumii, în care hotărăști cui îi deschizi ușa.\n\nZiua, soarele arde tot. Noaptea îți bat la ușă Vizitatori care arată și vorbesc exact ca oamenii. Asculți poveștile celor pe care îi primești, cauți semnele care îi dau de gol și faci ce trebuie, înainte să ucidă ei.",
-        "engine": "unity",
-        "game": {
-          "executable": null,
-          "markers": [
-            "NoImNotAHuman_Data"
-          ],
-          "stores": {
-            "steam": [
-              "3180070"
-            ]
-          },
-          "tested_builds": []
-        },
-        "id": "no-im-not-a-human-ro",
-        "language": "ro-RO",
-        "license": "",
-        "name": "No, I'm not a Human",
-        "notes": [
-          "Lasă limba jocului pe engleză (English). Textul apare în română."
-        ],
-        "requires": [],
-        "schema": 1,
-        "steps": [
-          {
-            "from": "files/0",
-            "to": "",
-            "type": "files"
-          }
-        ],
-        "translated": [],
-        "translator": "VonMitza",
-        "updated": "2026-12-31",
-        "version": "1.0"
-      },
-      "package": {
-        "sha256": "48144feb3caecc9d0c194ff55ee3fde8cc336386050a6670a3a64de109d22fdd",
-        "size": 831150,
-        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/no-im-not-a-human-ro-v1.0/no-im-not-a-human-ro-v1.0.zip"
-      },
-      "released": {
-        "1.0": "2026-12-31T10:58:15.7165157Z"
-      }
-    },
-    {
-      "manifest": {
-        "changelog": [],
-        "components": [],
-        "contact": "",
-        "credits": [],
         "description": "Outlast este un survival horror first person într-un azil izolat din munții Colorado. Ești Miles Upshur, un jurnalist care vrea să afle ce se ascunde acolo.\n\nNu poți lupta, deci fugi, te ascunzi și te strecori pe lângă cei dinăuntru, fără să știi când apare următorul. Jocul conține violență extremă și scene sexuale explicite.",
         "engine": "unreal",
         "game": {
@@ -2660,11 +2610,100 @@
         "1.0": "2026-12-31T10:57:13.2058064Z",
         "1.0.1": "2026-12-31T18:13:55.4747023Z"
       }
+    },
+    {
+      "hashes": {
+        "1.0": "48144feb3caecc9d0c194ff55ee3fde8cc336386050a6670a3a64de109d22fdd"
+      },
+      "manifest": {
+        "changelog": [
+          {
+            "changes": [
+              "Se instalează doar pe versiunea de joc pentru care este făcută traducerea."
+            ],
+            "version": "1.0.1"
+          }
+        ],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "No, I'm not a Human este un horror despre paranoia la sfârșitul lumii, în care hotărăști cui îi deschizi ușa.\n\nZiua, soarele arde tot. Noaptea îți bat la ușă Vizitatori care arată și vorbesc exact ca oamenii. Asculți poveștile celor pe care îi primești, cauți semnele care îi dau de gol și faci ce trebuie, înainte să ucidă ei.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "NoImNotAHuman_Data"
+          ],
+          "stores": {
+            "steam": [
+              "3180070"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "no-im-not-a-human-ro",
+        "known_originals": {
+          "NoImNotAHuman_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle": [
+            "fcf777cde2b31030d61ae76a4cce49f9dda8099088c083eb77af2c7de300fa45"
+          ]
+        },
+        "language": "ro-RO",
+        "license": "",
+        "name": "No, I'm not a Human",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română.",
+          "Traducerea este făcută pentru versiunea 1.3.19 a jocului."
+        ],
+        "requires": [],
+        "schema": 2,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          },
+          {
+            "to": "NoImNotAHuman_Data/StreamingAssets/aa/catalog.bin",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "NoImNotAHuman_Data/StreamingAssets/aa/catalog.bin",
+                    "original": {
+                      "sha256": "ce920720e430e2d942bc33f9538a0c09a3c39770ddbfde044a32a60ba0c96f57",
+                      "size": 46121
+                    }
+                  }
+                ],
+                "patch": "patches/0",
+                "result": {
+                  "sha256": "c2e1c40674b0a2440fa16a35dbc416a0781146e772a6956d50a38b1effca642f",
+                  "size": 46121
+                }
+              }
+            ]
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0.1"
+      },
+      "package": {
+        "sha256": "e685b9b2421bc89087b7f379b59a54cad7fd3c396a189d005a24d6bb93417af3",
+        "size": 813361,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/no-im-not-a-human-ro-v1.0.1/no-im-not-a-human-ro-v1.0.1.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:58:15.7165157Z",
+        "1.0.1": "2026-12-31T18:14:06.8011668Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "lKbPqrgg0rayzhai1ej3oE8SJ8q5+P/BwopF+4N13PC0NmnYg/RxTZGZJvOQWrdKB5i7KjH0mvSYNv5jZ8+KBg==",
-  "updated": "2026-12-31T18:13:55.98154Z",
+  "signature": "Dgc2kcgf+mqbTl+Sb6G/24NU5zQGFfaZqCamhNiVO0dsTKSTpWiXakX/zMeDm5mlGOV/LebJV5/FTnf5yMJuAg==",
+  "updated": "2026-12-31T18:14:07.4545246Z",
   "withdrawn": [
     {
       "date": "2026-12-31T18:03:29.4076911Z",

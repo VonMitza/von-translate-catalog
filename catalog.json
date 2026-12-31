@@ -2324,9 +2324,59 @@
       "released": {
         "1.0": "2026-12-31T10:57:49.446689Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Mouthwashing este un horror first person axat pe story, despre cinci oameni blocați pe o navă de marfă naufragiată în spațiu.\n\nCăpitanul vinovat a supraviețuit, dar nu mai poate vorbi și depinde de ceilalți. Urmărești cum foamea și izolarea macină echipajul, fără nicio șansă de salvare. Groaza este psihologică, iar detaliile din jur spun povestea.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Mouthwashing_Data/Languages"
+          ],
+          "stores": {
+            "steam": [
+              "2475490"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "mouthwashing-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Mouthwashing",
+        "notes": [
+          "În joc, alege „Română” din setările de limbă."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "51a5e92a6b98b4116efb04b150b795e8dcc1d0830a3cd7961599cac34e1d0c4e",
+        "size": 59800,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/mouthwashing-ro-v1.0/mouthwashing-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:58:02.0169027Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "Y+1clyfM2OhNJ93AxpnYhvCYDRHWjejpD+eTfB2yo0SaC2wxAl7Ap0Dk+R19fwJe2ZERLXMoPcBVPRWfnhv2BQ==",
-  "updated": "2026-12-31T10:57:49.8672773Z"
+  "signature": "Bucj1nHbmQRjCPEvLkCRj+y/+n/KT1JGGEH9Qe0GqMPzVvIwK9603j1whoKzoTb50WrO1jrIrAKhQARE6UadBQ==",
+  "updated": "2026-12-31T10:58:02.7088026Z"
 }

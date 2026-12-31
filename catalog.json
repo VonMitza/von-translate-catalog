@@ -2374,9 +2374,59 @@
       "released": {
         "1.0": "2026-12-31T10:58:02.0169027Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "No, I'm not a Human este un horror despre paranoia la sfârșitul lumii, în care hotărăști cui îi deschizi ușa.\n\nZiua, soarele arde tot. Noaptea îți bat la ușă Vizitatori care arată și vorbesc exact ca oamenii. Asculți poveștile celor pe care îi primești, cauți semnele care îi dau de gol și faci ce trebuie, înainte să ucidă ei.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "NoImNotAHuman_Data"
+          ],
+          "stores": {
+            "steam": [
+              "3180070"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "no-im-not-a-human-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "No, I'm not a Human",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "48144feb3caecc9d0c194ff55ee3fde8cc336386050a6670a3a64de109d22fdd",
+        "size": 831150,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/no-im-not-a-human-ro-v1.0/no-im-not-a-human-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:58:15.7165157Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "Bucj1nHbmQRjCPEvLkCRj+y/+n/KT1JGGEH9Qe0GqMPzVvIwK9603j1whoKzoTb50WrO1jrIrAKhQARE6UadBQ==",
-  "updated": "2026-12-31T10:58:02.7088026Z"
+  "signature": "laWU4alN6rTyW1Q0JsTL1uIIqMvIWTsQSaMOaOwDjwRGzM6vwEWF9vRgxY+kz2GLn0Kj1emCBgefuNAlcFcZCQ==",
+  "updated": "2026-12-31T10:58:16.1280177Z"
 }

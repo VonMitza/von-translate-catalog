@@ -1034,9 +1034,59 @@
       "released": {
         "1.0": "2026-12-31T10:57:13.2058064Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Life is Strange Remastered este un joc de aventură axat pe story, în care poți da timpul înapoi.\n\nEști Max, elevă pasionată de fotografie, și cauți împreună cu prietena ta Chloe o fată dispărută din Arcadia Bay. Poți schimba ce tocmai s-a întâmplat, dar orice schimbare are urmări. Versiunea Remastered are grafica și animațiile refăcute.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "LIS/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "1265920"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "life-is-strange-remastered-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Life is Strange Remastered",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.3"
+      },
+      "package": {
+        "sha256": "742099b1c8a009bf1d5c876f2db3d99dd462476732c82b82247d9524e6ce37f0",
+        "size": 1186941,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/life-is-strange-remastered-ro-v1.3/life-is-strange-remastered-ro-v1.3.zip"
+      },
+      "released": {
+        "1.3": "2026-12-31T10:57:31.1705918Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "vDzQnucDgo0fbAbDkaeJIiT57C8RNgKxEo0fTzStctn42kuQoOQNDtCRr7CLxvb5yMcCV/qQoCd8OpxzU8ZwDA==",
-  "updated": "2026-12-31T10:57:13.6891415Z"
+  "signature": "yQoNgYjGvCpPxXgro+8jGEuVqlvD6NXvT4J9jHmxSO8FvO9PJlW5z34KuVQIub8RARUAW0HW7Ucg6IGM6TqxDg==",
+  "updated": "2026-12-31T10:57:31.5946723Z"
 }

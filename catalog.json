@@ -981,9 +981,62 @@
       "released": {
         "1.1": "2026-12-31T10:56:56.0161239Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [
+          "files/0/ForeverAgo_Data/Managed/Assembly-CSharp.dll"
+        ],
+        "contact": "",
+        "credits": [],
+        "description": "Forever Ago este un joc de aventură axat pe story despre Alfred, care pleacă într-un road trip spre nord după o lovitură a sorții.\n\nTreci prin păduri și deșerturi, cunoști oameni cu poveștile lor și faci poze cu un aparat instant, care te ajută și la mici puzzle-uri. Prin amintirile lui Alfred, retrăiești o viață de iubire alături de Audrey.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "ForeverAgo_Data"
+          ],
+          "stores": {
+            "steam": [
+              "1215940"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "forever-ago-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Forever Ago",
+        "notes": [
+          "În joc, deschide Options > Language > Text Language, alege „Română” și apasă Apply.",
+          "Traducerea este făcută pentru versiunea 1.0.6 a jocului."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "e0e85a3284a77d88e62fa2b3dce6c9932368943a5da8975e64974ac7e6fc4dc9",
+        "size": 15086916,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/forever-ago-ro-v1.0/forever-ago-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:57:13.2058064Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "fbMKhJcHhO9qrDLpOH1uDuwXTdbKCrs08Clr0/nIyrxKGYzdUQt91zeNZOEq+95xUz0MFyNhVUwFFX8sJHicDQ==",
-  "updated": "2026-12-31T10:56:56.4144602Z"
+  "signature": "vDzQnucDgo0fbAbDkaeJIiT57C8RNgKxEo0fTzStctn42kuQoOQNDtCRr7CLxvb5yMcCV/qQoCd8OpxzU8ZwDA==",
+  "updated": "2026-12-31T10:57:13.6891415Z"
 }

@@ -2711,9 +2711,59 @@
       "released": {
         "1.0": "2026-12-31T10:59:49.1334752Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Witchfire este un shooter RPG first person, dark fantasy, în care ești un păcătos devenit vânător de vrăjitoare.\n\nPleci în expediții, lupți cu arme și vrăji, aduni loot și alegi: te retragi cu el sau riști o luptă cu gardienii vrăjitoarei. Dacă mori, ai o singură șansă să recuperezi ce ai pierdut.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Witchfire/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "3156770"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "witchfire-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Witchfire",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "bb585c7be2f4e90c4a05119107f3ea30f2bd8d0a4ab4f63ec85ccbce4bcf85b8",
+        "size": 632899,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/witchfire-ro-v1.0/witchfire-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T11:00:03.6701954Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "rnpIW+sXgQAq1pmK0ykdBJcJn+v9QJqET2ytNabTdTzPnEABgNvnGXOSIrKhTp8SDehg2odzXhJ2mGtByomWDQ==",
-  "updated": "2026-12-31T10:59:49.6885441Z"
+  "signature": "B6tWfqGd6UtUheqqKbyZ2nzkslLEEnm65CgSu1fkDzb0NFYhXQKllprfaju8Is/c80mdgrhG5xa98JLTXcfDCA==",
+  "updated": "2026-12-31T11:00:04.4258068Z"
 }

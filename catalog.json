@@ -2544,9 +2544,59 @@
       "released": {
         "1.0": "2026-12-31T10:58:52.1771258Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Queen's Domain este un action RPG retro-fantasy în care îți cauți tatăl, dispărut pe o insulă misterioasă.\n\nExplorezi un labirint plin de secrete, zbori de pe o platformă pe alta cu o sabie legendară și lupți cu hoarde de monștri. Găsești peste 50 de arme și crești în nivel, ca să faci față fiecărui boss.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "QueensDomain/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "1799840"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "queens-domain-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Queen's Domain",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.2"
+      },
+      "package": {
+        "sha256": "9c0d7c71be5b0d30e3dd5cf957764bbf490a0b67a9f5f53a416b2410aac5b84f",
+        "size": 950555,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/queens-domain-ro-v1.2/queens-domain-ro-v1.2.zip"
+      },
+      "released": {
+        "1.2": "2026-12-31T10:59:04.6727815Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "DZ0zgIFiiVNF7Ay7I3Z7rlcdEP5HFrHBKnnP/GAhpTg7bNbRKYpWlJ355tenX9z+xxAnodf9BOi5rouxh+s0CQ==",
-  "updated": "2026-12-31T10:58:52.6731385Z"
+  "signature": "RAFqD1Oj/wGOPt1FccYCX/TaTfmbnoWZO13Ns4Bs9nbpqVihe8SV/c9NcWJYBuEheezmKaplhKVfih++vcvwDA==",
+  "updated": "2026-12-31T10:59:05.2042085Z"
 }

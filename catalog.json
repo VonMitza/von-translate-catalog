@@ -609,9 +609,59 @@
       "released": {
         "1.0": "2026-12-31T10:54:26.5407498Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Clair Obscur: Expedition 33 este un RPG turn-based într-o lume fantasy inspirată de Franța din Belle Époque. În fiecare an, Pictorița pictează un număr, iar toți cei trecuți de vârsta aceea dispar.\n\nConduci expediția care vrea să o oprească. În lupte eschivezi, parezi și contraataci în timp real, iar între ele explorezi și îți construiești echipa.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Sandfall/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "1903340"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "clair-obscur-expedition-33-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Clair Obscur: Expedition 33",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "b71d03657f235ef47b33d001ac8cc8c7c8ea7435440df84ccb9cd9d4d1635244",
+        "size": 1245897,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/clair-obscur-expedition-33-ro-v1.0/clair-obscur-expedition-33-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:54:40.1191131Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "5uKlib0TxOGI1lAfo4GUGNKSxrM7F5aQhytdbaTwZVbv+fZo8l6Y1PYPRhng6fthoHRFqjr05HSSfkufIaWmCA==",
-  "updated": "2026-12-31T10:54:27.0270705Z"
+  "signature": "1rhozcAJqPe8xCfb2+7MbfncofYXDk0Gk0TpIxoqbj+OKwS1GYohCe+SuprMbvszCuyHDtLW0/iL5fXdsrrTDA==",
+  "updated": "2026-12-31T10:54:40.5365524Z"
 }

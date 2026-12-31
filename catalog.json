@@ -2424,9 +2424,79 @@
       "released": {
         "1.0": "2026-12-31T10:58:15.7165157Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Outlast este un survival horror first person într-un azil izolat din munții Colorado. Ești Miles Upshur, un jurnalist care vrea să afle ce se ascunde acolo.\n\nNu poți lupta, deci fugi, te ascunzi și te strecori pe lângă cei dinăuntru, fără să știi când apare următorul. Jocul conține violență extremă și scene sexuale explicite.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "OLGame/CookedPCConsole"
+          ],
+          "stores": {
+            "steam": [
+              "238320"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "outlast-ro",
+        "known_originals": {
+          "OLGame/CookedPCConsole/Startup.upk": [
+            "c072667fbc31e295bc0af3afe5dd04f089c10d7a37c00a28cb05aab243107fd1"
+          ],
+          "OLGame/Localization/INT/OLGame.int": [
+            "88b89e3c0c482f994ff186c2c1e76ee620df51e0c473a951a1c8b349ba7e59df"
+          ],
+          "OLGame/Localization/INT/OLNarrative.int": [
+            "06546c8788bd90cab5ee5e7178093ab92e38f8020dfd98fa2e9846bdd736156b"
+          ],
+          "OLGame/Localization/INT/OLNarrativeDLC.int": [
+            "39676313e41e509ad25200c83d31f6b687c6d622892a81a62296d75e2968c801"
+          ],
+          "OLGame/Localization/INT/OLSubtitles.int": [
+            "dc4524765401138831d4178e6b60f49cebf54fc41fc8264be06546da48dc3f91"
+          ],
+          "OLGame/Localization/INT/OLSubtitlesDLC.int": [
+            "8b0e02879ad93b5592a98e721c9e5e3670000f8ffff6f3bc862cc3e3153585d6"
+          ]
+        },
+        "language": "ro-RO",
+        "license": "",
+        "name": "Outlast",
+        "notes": [
+          "Lasă limba jocului pe engleză. După instalare, în opțiuni ea apare cu numele ROMÂNĂ."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "e3735b1d43ab666b2d7f9b6aec157d74eb327c5f8aadb77beddc37893663352d",
+        "size": 4641522,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/outlast-ro-v1.0/outlast-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:58:28.8402556Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "laWU4alN6rTyW1Q0JsTL1uIIqMvIWTsQSaMOaOwDjwRGzM6vwEWF9vRgxY+kz2GLn0Kj1emCBgefuNAlcFcZCQ==",
-  "updated": "2026-12-31T10:58:16.1280177Z"
+  "signature": "rkYmELbPQyhtovc+rPeDUMzB9lIq2OZk53tzYxG0hWWER2olSFBjEZbo3d5UaGanm9SnySkVhbO9TU9ykjC1Cg==",
+  "updated": "2026-12-31T10:58:29.3493154Z"
 }

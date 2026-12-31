@@ -2594,9 +2594,76 @@
       "released": {
         "1.2": "2026-12-31T10:59:04.6727815Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "SIGNALIS este un survival horror clasic, într-un viitor condus de un regim totalitar. Ești Elster, o androidă care se trezește într-o navă prăbușită și își caută partenera pierdută.\n\nExplorezi un complex în care ceva a mers îngrozitor de prost, rezolvi puzzle-uri și te ferești de creaturi, cu puține resurse la îndemână. Povestea amestecă vise, amintiri și horror cosmic.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "SIGNALIS_Data/data.unity3d"
+          ],
+          "stores": {
+            "steam": [
+              "1262350"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "signalis-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "SIGNALIS",
+        "notes": [
+          "În joc, la Settings, alege English ca limbă (Language). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 2,
+        "steps": [
+          {
+            "to": "SIGNALIS_Data/data.unity3d",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "SIGNALIS_Data/data.unity3d",
+                    "original": {
+                      "sha256": "a4e56f1e4de6a792d6a5f0152ddd3303e30bdd23c2ff37317b4228e1ecd03f26",
+                      "size": 610060706
+                    }
+                  }
+                ],
+                "patch": "patches/0",
+                "result": {
+                  "sha256": "bd08ecc0efc68892f71109f1e7193e41c5fa29694b81413f0105b6d1f2f7e418",
+                  "size": 611245008
+                }
+              }
+            ]
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "8bfa44ed3052c195a4315fad861729b03fc382ffc06594813a6128b29774ebf9",
+        "size": 1136786,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/signalis-ro-v1.0/signalis-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:59:21.5094591Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "RAFqD1Oj/wGOPt1FccYCX/TaTfmbnoWZO13Ns4Bs9nbpqVihe8SV/c9NcWJYBuEheezmKaplhKVfih++vcvwDA==",
-  "updated": "2026-12-31T10:59:05.2042085Z"
+  "signature": "K3qmO92X8c/vBGKuOE+cB/zJpDCWIyWqqF2IxuiyPASXrH8FkZEsqnR36CttroU4dgx9Vo8NOkAhTphI2hwLCQ==",
+  "updated": "2026-12-31T10:59:22.0846697Z"
 }

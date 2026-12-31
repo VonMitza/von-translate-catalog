@@ -455,9 +455,61 @@
       "released": {
         "1.3": "2026-12-31T10:53:10.8761379Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Amnesia: Rebirth este un horror first person în care te trezești în mijlocul deșertului algerian, fără să știi ce s-a întâmplat.\n\nEști Tasi și refaci drumul ca să îți recapeți amintirile. Explorezi, rezolvi puzzle-uri, te ferești de întuneric și te ascunzi de creaturi. Dacă vrei mai mult povestea decât groaza, alegi modul Aventură.",
+        "engine": "other",
+        "game": {
+          "executable": null,
+          "markers": [
+            "config/base_english.lang",
+            "config/lang_main/english.lang"
+          ],
+          "stores": {
+            "steam": [
+              "999220"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "amnesia-rebirth-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Amnesia: Rebirth",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română.",
+          "Pornește subtitrările din opțiuni. Pe engleză, jocul nu le pornește singur."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "3f1a3c4323ed3339d701ee4b84d3e2d9341c6e42abb069400ad731d928cf9bf4",
+        "size": 205120,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/amnesia-rebirth-ro-v1.0/amnesia-rebirth-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:53:52.0862541Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "YDjzojWjRzJXSYCb8/GzpxlIIyiqW5dpMXj3O9HtPsoviwIRAizTRfBD9XeHn1Q0TAxBsfEx5/ClYw3M7nUiAA==",
-  "updated": "2026-12-31T10:53:11.3564818Z"
+  "signature": "HDCJ1f0VHJo/lzFIw3994nM3A1SCjOUyb4zt6yYDWgUDV/8K2muyFvrxlx37x3Z8fzWi1T1E7tlWEks3eYmsBw==",
+  "updated": "2026-12-31T10:53:52.4789182Z"
 }

@@ -1,4 +1,5 @@
 {
+  "feedback": "https://von-translate-feedback.von-translate.workers.dev",
   "games": [
     {
       "manifest": {
@@ -159,5 +160,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-30T19:51:04.9199733Z"
+  "updated": "2026-12-31T00:47:07.5781924Z"
 }

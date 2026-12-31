@@ -220,9 +220,244 @@
       "released": {
         "1.0": "2026-12-31T08:22:51.4252436Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [
+          "Am I Nima_Data/Managed/Assembly-CSharp.dll"
+        ],
+        "contact": "",
+        "credits": [],
+        "description": "Am I Nima este un horror psihologic în care trebuie să îți convingi mama că ești chiar fiica ei. Nu îți amintești nimic, iar ea te ține închisă în subsol.\n\nGăsești cuvinte în obiectele din jur și le combini, ca să scoți la iveală amintiri. Apoi le folosești la testele mamei: îi spui ce vrea să audă sau cauți adevărul?",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Am I Nima_Data/data.unity3d"
+          ],
+          "stores": {
+            "steam": [
+              "3224600"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "am-i-nima-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Am I Nima",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 2,
+        "steps": [
+          {
+            "to": "Am I Nima_Data/data.unity3d",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/data.unity3d",
+                    "original": {
+                      "sha256": "18046a4f07de35d912e1841314fe12215807c77f10ecbd47a1acdad5f0666ef5",
+                      "size": 232546452
+                    }
+                  }
+                ],
+                "patch": "patches/0",
+                "result": {
+                  "sha256": "a762fe4d2ba3ebab1f2d639de2a820ffd2bbf4799e36bc814cc3769b948caaac",
+                  "size": 254211149
+                }
+              },
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/data.unity3d",
+                    "original": {
+                      "sha256": "536d15e85da4dda1f589325be484fd7438e7cc006c1353ded056dc01aa922335"
+                    }
+                  }
+                ],
+                "patch": "patches/1",
+                "result": {
+                  "sha256": "09362326e584cb881524a2442a663a6ca9b5a2ed5da470dc1c9015af23b90d93"
+                }
+              }
+            ]
+          },
+          {
+            "to": "Am I Nima_Data/StreamingAssets/aa/catalog.json",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/StreamingAssets/aa/catalog.json",
+                    "original": {
+                      "sha256": "da25d3d795322888b4f75eaf2f2b19f407c471c5c35ba0d3c04cf31d0aed63cf",
+                      "size": 48190
+                    }
+                  }
+                ],
+                "patch": "patches/2",
+                "result": {
+                  "sha256": "7c3dca2b5d32fbb80f53d76cd065f19f0458d8f932c1586a518884a4f84fdd4e",
+                  "size": 48190
+                }
+              },
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/StreamingAssets/aa/catalog.json",
+                    "original": {
+                      "sha256": "349e16764adf4e0c52f39ff25a42534ee637b9a81be33a098fb3dcf8857ce3a1"
+                    }
+                  }
+                ],
+                "patch": "patches/3",
+                "result": {
+                  "sha256": "0c1c4d84518979821a0c562710be507ce2bc5d9f907e21335a42ac189367f4da"
+                }
+              }
+            ]
+          },
+          {
+            "to": "Am I Nima_Data/Managed/Assembly-CSharp.dll",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/Managed/Assembly-CSharp.dll",
+                    "original": {
+                      "sha256": "484939087afc25e790065fb04b4a6346931f160f489dbb5622295c3e21ca41f1",
+                      "size": 353792
+                    }
+                  }
+                ],
+                "patch": "patches/4",
+                "result": {
+                  "sha256": "16a21820df71d4fea68fc4cd273ff71017adf008de936fb5ff600dd024618a6e",
+                  "size": 353792
+                }
+              },
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/Managed/Assembly-CSharp.dll",
+                    "original": {
+                      "sha256": "9adadfef470a6bed9ca4fb7c9a090df8ac1ccd42c2809a67e42b5f2fbdc97f96"
+                    }
+                  }
+                ],
+                "patch": "patches/5",
+                "result": {
+                  "sha256": "0a8b5bb40aaa7c389cc8acab66439b7d13f8c654dc9796b7df3cae0069f7afa5"
+                }
+              }
+            ]
+          },
+          {
+            "to": "Am I Nima_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-english(en)_assets_all.bundle",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-english(en)_assets_all.bundle",
+                    "original": {
+                      "sha256": "7db78a05cf585fd07853f6bb7d3fbd933e312e414efa8293aa1de250fbbb7a0c",
+                      "size": 2800577
+                    }
+                  }
+                ],
+                "patch": "patches/6",
+                "result": {
+                  "sha256": "f54521b79c9e093f906e68a1e08b3327c3550ad4ae3de0efaec5d1e5b4aedd74",
+                  "size": 4141131
+                }
+              },
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-english(en)_assets_all.bundle",
+                    "original": {
+                      "sha256": "887267124fca7b933723334e11ce28be6ec9067141f6c38db75a6ecdb3f9268a"
+                    }
+                  }
+                ],
+                "patch": "patches/7",
+                "result": {
+                  "sha256": "7f95e264874eef9d624ae157d399b7f5aa7ee178ff274d7d27e7a87f1f82241a"
+                }
+              }
+            ]
+          },
+          {
+            "to": "Am I Nima_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-shared_assets_all.bundle",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-shared_assets_all.bundle",
+                    "original": {
+                      "sha256": "a8e5f6cadf3416672573b6c7c010e4d89cc522c51d0e650ed96e7c483fb6b1f2",
+                      "size": 34377
+                    }
+                  }
+                ],
+                "patch": "patches/8",
+                "result": {
+                  "sha256": "eaf535ae2b28984b088257c1761a5c0ecaae2f3c9df6520f4d8b2604bfcd82b0",
+                  "size": 35761
+                }
+              }
+            ]
+          },
+          {
+            "to": "Am I Nima_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Am I Nima_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle",
+                    "original": {
+                      "sha256": "24f02552692cd1535e500afc1ab68e369af946e3b2dca93f2b7771bd1dd0c0be",
+                      "size": 68053
+                    }
+                  }
+                ],
+                "patch": "patches/9",
+                "result": {
+                  "sha256": "81dfc7ac9a6ebb0fabd71b98052fbcdc1db0ab12ec412c80c98c209daa28a494",
+                  "size": 71947
+                }
+              }
+            ]
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.3"
+      },
+      "package": {
+        "sha256": "294bade47112bf5bc6e54e73bd35a498be25260a27806a9fd6020d7bf3c69961",
+        "size": 19321707,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/am-i-nima-ro-v1.3/am-i-nima-ro-v1.3.zip"
+      },
+      "released": {
+        "1.3": "2026-12-31T10:53:10.8761379Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "5+hgUvwLpsZnaGXQVyk+73aJMJodKxw6yYbgH6wnvnm903y826q2eb6GA7dowvLvEWAH6DG2+NSHRnj3TBXCCQ==",
-  "updated": "2026-12-31T10:15:44.995886Z"
+  "signature": "YDjzojWjRzJXSYCb8/GzpxlIIyiqW5dpMXj3O9HtPsoviwIRAizTRfBD9XeHn1Q0TAxBsfEx5/ClYw3M7nUiAA==",
+  "updated": "2026-12-31T10:53:11.3564818Z"
 }

@@ -559,9 +559,59 @@
       "released": {
         "1.0": "2026-12-31T10:54:10.0053982Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Cairn este un simulator de cățărare cu elemente de survival, în care vrei să ajungi pe un vârf pe care nu l-a atins nimeni.\n\nTe cațări oriunde: alegi traseul, pui mâinile și picioarele pe prize și ai grijă la echilibru, altfel cazi. Împarți cu grijă mâncarea, apa și pitoanele, ca să reziști până sus.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Cairn_Data"
+          ],
+          "stores": {
+            "steam": [
+              "1588550"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "cairn-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Cairn",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "1bd3016c759c491ddb4e2a0449edbabf4465cddb5627298b21adb0ab1ab4216a",
+        "size": 9730759,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/cairn-ro-v1.0/cairn-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:54:26.5407498Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "XQ4XmBqQzyXiXywK+4iK2DzpxotFo9qFqBgkaBg1ptUdJPkmMep3/mKfZTZF6jhB86MUukaDE39qRU07yVQuDw==",
-  "updated": "2026-12-31T10:54:10.3879472Z"
+  "signature": "5uKlib0TxOGI1lAfo4GUGNKSxrM7F5aQhytdbaTwZVbv+fZo8l6Y1PYPRhng6fthoHRFqjr05HSSfkufIaWmCA==",
+  "updated": "2026-12-31T10:54:27.0270705Z"
 }

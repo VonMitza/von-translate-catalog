@@ -845,59 +845,6 @@
     {
       "manifest": {
         "changelog": [],
-        "components": [
-          "files/0/ForeverAgo_Data/Managed/Assembly-CSharp.dll"
-        ],
-        "contact": "",
-        "credits": [],
-        "description": "Forever Ago este un joc de aventură axat pe story despre Alfred, care pleacă într-un road trip spre nord după o lovitură a sorții.\n\nTreci prin păduri și deșerturi, cunoști oameni cu poveștile lor și faci poze cu un aparat instant, care te ajută și la mici puzzle-uri. Prin amintirile lui Alfred, retrăiești o viață de iubire alături de Audrey.",
-        "engine": "unity",
-        "game": {
-          "executable": null,
-          "markers": [
-            "ForeverAgo_Data"
-          ],
-          "stores": {
-            "steam": [
-              "1215940"
-            ]
-          },
-          "tested_builds": []
-        },
-        "id": "forever-ago-ro",
-        "language": "ro-RO",
-        "license": "",
-        "name": "Forever Ago",
-        "notes": [
-          "În joc, deschide Options > Language > Text Language, alege „Română” și apasă Apply.",
-          "Traducerea este făcută pentru versiunea 1.0.6 a jocului."
-        ],
-        "requires": [],
-        "schema": 1,
-        "steps": [
-          {
-            "from": "files/0",
-            "to": "",
-            "type": "files"
-          }
-        ],
-        "translated": [],
-        "translator": "VonMitza",
-        "updated": "2026-12-31",
-        "version": "1.0"
-      },
-      "package": {
-        "sha256": "e0e85a3284a77d88e62fa2b3dce6c9932368943a5da8975e64974ac7e6fc4dc9",
-        "size": 15086916,
-        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/forever-ago-ro-v1.0/forever-ago-ro-v1.0.zip"
-      },
-      "released": {
-        "1.0": "2026-12-31T10:57:13.2058064Z"
-      }
-    },
-    {
-      "manifest": {
-        "changelog": [],
         "components": [],
         "contact": "",
         "credits": [],
@@ -2621,11 +2568,103 @@
       "released": {
         "1.0": "2026-12-31T11:00:03.6701954Z"
       }
+    },
+    {
+      "hashes": {
+        "1.0": "e0e85a3284a77d88e62fa2b3dce6c9932368943a5da8975e64974ac7e6fc4dc9"
+      },
+      "manifest": {
+        "changelog": [
+          {
+            "changes": [
+              "Pachet mai mic: aplicația reface fișierul mare direct din jocul tău.",
+              "Se instalează doar pe versiunea de joc pentru care este făcută traducerea."
+            ],
+            "version": "1.0.1"
+          }
+        ],
+        "components": [
+          "files/0/ForeverAgo_Data/Managed/Assembly-CSharp.dll"
+        ],
+        "contact": "",
+        "credits": [],
+        "description": "Forever Ago este un joc de aventură axat pe story despre Alfred, care pleacă într-un road trip spre nord după o lovitură a sorții.\n\nTreci prin păduri și deșerturi, cunoști oameni cu poveștile lor și faci poze cu un aparat instant, care te ajută și la mici puzzle-uri. Prin amintirile lui Alfred, retrăiești o viață de iubire alături de Audrey.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "ForeverAgo_Data"
+          ],
+          "stores": {
+            "steam": [
+              "1215940"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "forever-ago-ro",
+        "known_originals": {
+          "ForeverAgo_Data/Managed/Assembly-CSharp.dll": [
+            "fcd156190cd7a9f92aba4d18d480041a3f132b196e7e8abacae5fc5c5395f452"
+          ]
+        },
+        "language": "ro-RO",
+        "license": "",
+        "name": "Forever Ago",
+        "notes": [
+          "În joc, deschide Options > Language > Text Language, alege „Română” și apasă Apply.",
+          "Traducerea este făcută pentru versiunea 1.0.6 a jocului."
+        ],
+        "requires": [],
+        "schema": 2,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          },
+          {
+            "to": "ForeverAgo_Data/sharedassets0.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "ForeverAgo_Data/sharedassets0.assets",
+                    "original": {
+                      "sha256": "1561122220372e38ab33c5fa2ee66a496bee10358aaf807fcf8b61014a5afdae",
+                      "size": 35156184
+                    }
+                  }
+                ],
+                "patch": "patches/0",
+                "result": {
+                  "sha256": "01bb502805cb91d14e797d26793dfbbb06f55d1a4f1dacff427a1d35430e29c2",
+                  "size": 42344564
+                }
+              }
+            ]
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0.1"
+      },
+      "package": {
+        "sha256": "72299a38ab0f8fcd984fabefa34a6f32570fdafe21c609c5dce3bb11e6c00a5a",
+        "size": 1173865,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/forever-ago-ro-v1.0.1/forever-ago-ro-v1.0.1.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:57:13.2058064Z",
+        "1.0.1": "2026-12-31T18:13:55.4747023Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "Sv0GvAJnidovs5Jc6ulux9oYLQjyEnWvVoqS6++n0fCUcHW8j3Dc7+dq6LWUliO2tPVrGraBK8pZNBf2P2AfAA==",
-  "updated": "2026-12-31T18:03:29.8942774Z",
+  "signature": "lKbPqrgg0rayzhai1ej3oE8SJ8q5+P/BwopF+4N13PC0NmnYg/RxTZGZJvOQWrdKB5i7KjH0mvSYNv5jZ8+KBg==",
+  "updated": "2026-12-31T18:13:55.98154Z",
   "withdrawn": [
     {
       "date": "2026-12-31T18:03:29.4076911Z",

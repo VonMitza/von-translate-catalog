@@ -2661,9 +2661,59 @@
       "released": {
         "1.0": "2026-12-31T10:59:21.5094591Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "SILENT HILL 2 este un horror psihologic third person, remake-ul jocului cu același nume. James primește o scrisoare de la soția lui, care a murit, și se întoarce în Silent Hill ca să o caute.\n\nExplorezi orașul acoperit de ceață, rezolvi puzzle-uri și te aperi de monștri cu ce găsești, de la o țeavă de oțel la un pistol.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "SHProto/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "2124490"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "silent-hill-2-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "SILENT HILL 2",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "SHProto/Content/Paks/~mods",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "a705f3fd75737095fe1e92302643c18207b4d5a8b1d3ef0fe1c821fb158ee372",
+        "size": 386849,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/silent-hill-2-ro-v1.0/silent-hill-2-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:59:49.1334752Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "K3qmO92X8c/vBGKuOE+cB/zJpDCWIyWqqF2IxuiyPASXrH8FkZEsqnR36CttroU4dgx9Vo8NOkAhTphI2hwLCQ==",
-  "updated": "2026-12-31T10:59:22.0846697Z"
+  "signature": "rnpIW+sXgQAq1pmK0ykdBJcJn+v9QJqET2ytNabTdTzPnEABgNvnGXOSIrKhTp8SDehg2odzXhJ2mGtByomWDQ==",
+  "updated": "2026-12-31T10:59:49.6885441Z"
 }

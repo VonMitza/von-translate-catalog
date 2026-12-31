@@ -507,9 +507,61 @@
       "released": {
         "1.0": "2026-12-31T10:53:52.0862541Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Amnesia: The Bunker este un horror first person într-un buncăr din Primul Război Mondial, unde un monstru te vânează fără oprire.\n\nExplorezi în ritmul tău, cauți provizii, faci unelte prin crafting și ții lumina aprinsă. Monstrul reacționează la fiecare mișcare și sunet, iar multe se schimbă de la o partidă la alta.",
+        "engine": "other",
+        "game": {
+          "executable": null,
+          "markers": [
+            "config/base_english.lang",
+            "config/lang_main/english.lang"
+          ],
+          "stores": {
+            "steam": [
+              "1944430"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "amnesia-the-bunker-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Amnesia: The Bunker",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română.",
+          "Pornește subtitrările din opțiuni. Pe engleză, jocul nu le pornește singur."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "6f99a3edcff31228aeb1b07d228007bfd2d59c7f58d499522eb2b598a4774634",
+        "size": 137794,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/amnesia-the-bunker-ro-v1.0/amnesia-the-bunker-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:54:10.0053982Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "HDCJ1f0VHJo/lzFIw3994nM3A1SCjOUyb4zt6yYDWgUDV/8K2muyFvrxlx37x3Z8fzWi1T1E7tlWEks3eYmsBw==",
-  "updated": "2026-12-31T10:53:52.4789182Z"
+  "signature": "XQ4XmBqQzyXiXywK+4iK2DzpxotFo9qFqBgkaBg1ptUdJPkmMep3/mKfZTZF6jhB86MUukaDE39qRU07yVQuDw==",
+  "updated": "2026-12-31T10:54:10.3879472Z"
 }

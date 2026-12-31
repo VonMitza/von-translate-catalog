@@ -1084,9 +1084,1249 @@
       "released": {
         "1.3": "2026-12-31T10:57:31.1705918Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [
+          "Lista de cuvinte românești vine din dicționarul hunspell-ro (rospell)",
+          "sub licențele GPL 2.0",
+          "LGPL 2.1 și MPL 1.1."
+        ],
+        "description": "Mik este un platformer first person axat pe story. Te trezești dintr-un vis nesfârșit într-un complex părăsit, parte dintr-o megastructură care se destramă.\n\nAlergi, sari și te cațări printre țevi prăbușite, rezolvi puzzle-uri cu obiectele din jur și cobori tot mai adânc. Pe drum afli ce s-a întâmplat cu locul acesta și ce te cheamă de jos.",
+        "engine": "unity",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Mik_Data/resources.assets",
+            "GameAssembly.dll"
+          ],
+          "stores": {
+            "steam": [
+              "2547010"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "mik-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Mik",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română.",
+          "Vocile rămân în engleză, așa că pornește subtitrările din setări.",
+          "În jocul de cuvinte din terminal scrii fără diacritice."
+        ],
+        "requires": [],
+        "schema": 2,
+        "steps": [
+          {
+            "to": "Mik_Data/level0",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level0",
+                    "original": {
+                      "sha256": "6880d26248b2de299d3f9bca47f37692db8fb02b3db332066eed10142ecd9469",
+                      "size": 19292
+                    }
+                  }
+                ],
+                "patch": "patches/0",
+                "result": {
+                  "sha256": "c0649777a82f4b238a03ff1a643fdd6b4549aeba8b9c4297b76a6ae4ec8760e1",
+                  "size": 20928
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level1",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level1",
+                    "original": {
+                      "sha256": "08727ee38846a01b5c45feb33927d702f3a57932a9674e414a5338663d81ce54",
+                      "size": 921200
+                    }
+                  }
+                ],
+                "patch": "patches/1",
+                "result": {
+                  "sha256": "ecabad5c49c06dc5c5b62b27aba34a4713b497fc1c2efb89e9971a9bfd9e12ff",
+                  "size": 1033392
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level10",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level10",
+                    "original": {
+                      "sha256": "162a1bdc98febaff9d7035a744a60fad8166b764b45e24ea0b81f599caaa7202",
+                      "size": 271800
+                    }
+                  }
+                ],
+                "patch": "patches/2",
+                "result": {
+                  "sha256": "a4df5bf5787ff52344f87966f42d1c4b363d3aac44358fb87339ec9405d929d6",
+                  "size": 273056
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level11",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level11",
+                    "original": {
+                      "sha256": "12520543d414d02646095159bfa395ba19122e57f66d4e774b713ec9a7a5b440",
+                      "size": 26872372
+                    }
+                  }
+                ],
+                "patch": "patches/3",
+                "result": {
+                  "sha256": "52c902710e57759d4023cc3d6474fec3b56cd77fc34c0139f01bf4e8e09a48e7",
+                  "size": 26886112
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level12",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level12",
+                    "original": {
+                      "sha256": "b3af2c96e9b8520916c5ffc5c85dbb4a3e4f0d9fa36011a4a4e619c242143652",
+                      "size": 6015388
+                    }
+                  }
+                ],
+                "patch": "patches/4",
+                "result": {
+                  "sha256": "b4f5d8561ede920cc1efa33965b7e27c2e73b895e75de444002fa7da9e54dd0b",
+                  "size": 6025328
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level13",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level13",
+                    "original": {
+                      "sha256": "36c6e19fbfc7276450bdab276b85d66890a53454d542a34229389f3cd5de9061",
+                      "size": 7306668
+                    }
+                  }
+                ],
+                "patch": "patches/5",
+                "result": {
+                  "sha256": "6b6e06f8fd6c64f7c89a4effbf9261cd7143ea2c0df9e51378a7eb8c9a69edbe",
+                  "size": 7309648
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level14",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level14",
+                    "original": {
+                      "sha256": "04a1693f70e24aea1736f51cc99aaedb9a81255fabaebf0fa74a6d3ce15d36f2",
+                      "size": 28807124
+                    }
+                  }
+                ],
+                "patch": "patches/6",
+                "result": {
+                  "sha256": "811c91de61eb46210d80c79377d82e7a414b7ad069bb879c7d26c67635b14d7b",
+                  "size": 28813024
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level15",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level15",
+                    "original": {
+                      "sha256": "e4dc54ddb73d833c5f8ce3b4b12251087171cc4fdf684b51cb564a3c5a307e81",
+                      "size": 22437328
+                    }
+                  }
+                ],
+                "patch": "patches/7",
+                "result": {
+                  "sha256": "ed9e6c6f9b9803a1cd6272025b083d5c716c6388fef3bfd917eb7ee6950d7e9f",
+                  "size": 22445280
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level17",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level17",
+                    "original": {
+                      "sha256": "11b0eb0bdb3723044747600301a82279bbfcae38125ba243df4031c278d8542c",
+                      "size": 76340544
+                    }
+                  }
+                ],
+                "patch": "patches/8",
+                "result": {
+                  "sha256": "3a36159beaf9a1f1bbffe048bcb6464d601d466deedeb7469ab029e45c5c2f42",
+                  "size": 76375504
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level19",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level19",
+                    "original": {
+                      "sha256": "3628bbae0ba3cb8b8a3466a8fc9f4e6dc6e931a4c77324d75b9dfc12375e826c",
+                      "size": 43280608
+                    }
+                  }
+                ],
+                "patch": "patches/9",
+                "result": {
+                  "sha256": "e9ed23fbd918a78ce3328b13dc3c42e115af51d9b48af625a1f161cb39077a32",
+                  "size": 43286848
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level2",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level2",
+                    "original": {
+                      "sha256": "b831f270c8a94c8b47329240774c6c9264daee5e6d7b2c414f2c973bfae8eaa7",
+                      "size": 21892
+                    }
+                  }
+                ],
+                "patch": "patches/10",
+                "result": {
+                  "sha256": "ad8e92a9197d82dd223377db200b66472c12e2a97ae20ebc3b063571e57d8a26",
+                  "size": 23120
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level20",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level20",
+                    "original": {
+                      "sha256": "1abcec901531757a5d143033eecb1e957df834024ab5a7f860140b2c95b5a823",
+                      "size": 25288
+                    }
+                  }
+                ],
+                "patch": "patches/11",
+                "result": {
+                  "sha256": "dfa24d6bc5004b04ccf7dbca1f6e86b2cb867c3fe24e19018d6f3763e17724d3",
+                  "size": 27952
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level21",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level21",
+                    "original": {
+                      "sha256": "dd7268ee0506df0d6b4c3c454c3a34569375afb3e16efad1a528fdbaf34cb178",
+                      "size": 24747472
+                    }
+                  }
+                ],
+                "patch": "patches/12",
+                "result": {
+                  "sha256": "f8eb45fc3216c6043eefab2876bb0238ff10194d083e06408db92eb036bbac83",
+                  "size": 24754768
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level23",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level23",
+                    "original": {
+                      "sha256": "e128f77d181f8e6c9be3bdc1b16a2db1fcc5ab185cdc5db48374fb2498b48ca8",
+                      "size": 404676
+                    }
+                  }
+                ],
+                "patch": "patches/13",
+                "result": {
+                  "sha256": "e7a444185aa30cbc41904662a99318825d4abe563638cc3ae452d44030806344",
+                  "size": 422352
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level25",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level25",
+                    "original": {
+                      "sha256": "bf9a037c513427e8103c175052c91891da57d20e6a47452bfaefad6c3ef0f939",
+                      "size": 52823344
+                    }
+                  }
+                ],
+                "patch": "patches/14",
+                "result": {
+                  "sha256": "cdef7e4201c425e88ad67a3be390fa1894a063999e7308d80766082b622ebcf1",
+                  "size": 52896080
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level26",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level26",
+                    "original": {
+                      "sha256": "e554f0d0e863aadd34139276f8b7c771846ca5f3659d236fc59965acc1c2200d",
+                      "size": 16249056
+                    }
+                  }
+                ],
+                "patch": "patches/15",
+                "result": {
+                  "sha256": "a8b53f644d9b9bd1b70bd829b733f0ade27130a1044c39d50e85e9f019979832",
+                  "size": 16249856
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level27",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level27",
+                    "original": {
+                      "sha256": "77575637a32fb516a19366591c467468856cf7c7ad246313c1eacee6abc4e385",
+                      "size": 133938032
+                    }
+                  }
+                ],
+                "patch": "patches/16",
+                "result": {
+                  "sha256": "bbd71fb3dd14f02bca8a4bc27a378e5b1d092c5fd0dd4bf77c7226f246f605d0",
+                  "size": 133987792
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level28",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level28",
+                    "original": {
+                      "sha256": "87db23ed9e536a2007838bac3c4c23a0016fc809315fd4ef60648571d0b09186",
+                      "size": 2132992
+                    }
+                  }
+                ],
+                "patch": "patches/17",
+                "result": {
+                  "sha256": "b318887631150f9220835ad56ce99106a24eeec0a591143f9b7012a6c26092a3",
+                  "size": 2135728
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level29",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level29",
+                    "original": {
+                      "sha256": "dc05e42c71ead02789481bafd01b5161db176ec07ad15742c0cb52e1b588b7d8",
+                      "size": 3749284
+                    }
+                  }
+                ],
+                "patch": "patches/18",
+                "result": {
+                  "sha256": "8e3c6846315949545f1d5ae04c3096c6451fa95c50b59362a94f3a72f83ecce1",
+                  "size": 3769056
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level3",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level3",
+                    "original": {
+                      "sha256": "9fca4e61cf6dfd2b3092a7442a428f8c976042b859ebdba6304733d160887460",
+                      "size": 11820
+                    }
+                  }
+                ],
+                "patch": "patches/19",
+                "result": {
+                  "sha256": "a125f2c6c65df46530dd4b5f28408e8c110b9702142b2aa363d63dff14d7edac",
+                  "size": 13376
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level30",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level30",
+                    "original": {
+                      "sha256": "36f5fbdca06243bcd79174e01b2cbb4c4cfe03dfa8fe7137843e0ba1fadf79ca",
+                      "size": 15372940
+                    }
+                  }
+                ],
+                "patch": "patches/20",
+                "result": {
+                  "sha256": "1f83818bd1c232b18c3e558fda29ce8f7e9475d6fdaec1050879096add8955ab",
+                  "size": 15373632
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level31",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level31",
+                    "original": {
+                      "sha256": "a1f2ac434061a1c2db6564e6b381acdad812b5998ec2be176a77228f146021b4",
+                      "size": 22465216
+                    }
+                  }
+                ],
+                "patch": "patches/21",
+                "result": {
+                  "sha256": "2d287501059d663aebe91d1967b5dba24e6961368bbe1cb126e55887be66a8dc",
+                  "size": 22472528
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level33",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level33",
+                    "original": {
+                      "sha256": "7bc202b55ea5bde7ff306d61186392cad72b3440347c90652fcf70ccd115e049",
+                      "size": 816576
+                    }
+                  }
+                ],
+                "patch": "patches/22",
+                "result": {
+                  "sha256": "25ad8d47e4ed12cb96f1d47c92d5b9a14d1d5b97a7c009393188808c9ae42709",
+                  "size": 823568
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level35",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level35",
+                    "original": {
+                      "sha256": "b9ceff941a7615b7d6157aba663bf00858b9930958790f48bb583abd4dba0afc",
+                      "size": 11150332
+                    }
+                  }
+                ],
+                "patch": "patches/23",
+                "result": {
+                  "sha256": "190fb03c5e12239262a9f78d337b16f1c4b73b1e38a0b744dc49b3e939389cc3",
+                  "size": 11159616
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level37",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level37",
+                    "original": {
+                      "sha256": "d83b5390fa1a7d6ae4ac89f04bb3c284d0a60d85699ce5f141593e14113c1ebb",
+                      "size": 10940576
+                    }
+                  }
+                ],
+                "patch": "patches/24",
+                "result": {
+                  "sha256": "77069d536517b359f7abab4d9a9feca72f1739cc946b35c9a584d73181fc0ba4",
+                  "size": 10949440
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level38",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level38",
+                    "original": {
+                      "sha256": "69401cbde29f88248ee5afe2cde6e6a34b0940f3aa273642fd5695e60472fddb",
+                      "size": 17849232
+                    }
+                  }
+                ],
+                "patch": "patches/25",
+                "result": {
+                  "sha256": "a03138c66a06ed829b476eae7bb71d72ad509ed84ca0d6f6b893fff67c569b87",
+                  "size": 17856864
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level39",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level39",
+                    "original": {
+                      "sha256": "8100b0dd9714c0999580b039d2cdf292b8324281c1ac420bc6935b8f8b14c972",
+                      "size": 15560
+                    }
+                  }
+                ],
+                "patch": "patches/26",
+                "result": {
+                  "sha256": "81b14da72788533ba2c4a53bb41af223a71e02b4cc4d6bd653193eeaf54b8eb5",
+                  "size": 17632
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level40",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level40",
+                    "original": {
+                      "sha256": "ed433b01b416d3536ae7cd9b1105e4a2bc0220bbc50222953c266c9764ccbfaf",
+                      "size": 2860332
+                    }
+                  }
+                ],
+                "patch": "patches/27",
+                "result": {
+                  "sha256": "3461d6e5bf59283a20b1ad5bd632f85af850c622a682c1d53652b8db604d1acd",
+                  "size": 2864160
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level41",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level41",
+                    "original": {
+                      "sha256": "30ec7799117d1f689310c965bba0aa637acf6172f91ed755995482b789281f5b",
+                      "size": 1151936
+                    }
+                  }
+                ],
+                "patch": "patches/28",
+                "result": {
+                  "sha256": "61b0c7e13d0d6130e43a820b2a6ff9e8e0fa1ce6fbcc513ad45943d5cdd2db32",
+                  "size": 1155584
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level42",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level42",
+                    "original": {
+                      "sha256": "68e1b5781c0827cb998316bbba83766e6cf39575a9e1be08cb51e5c9f3d69ac8",
+                      "size": 14402460
+                    }
+                  }
+                ],
+                "patch": "patches/29",
+                "result": {
+                  "sha256": "e611b3489387c2a7c32d9ae2c22b6806a698f25ad2e33936169a4e40a1db1b69",
+                  "size": 14405360
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level43",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level43",
+                    "original": {
+                      "sha256": "954eb05e5cc369feb831af5c0fd6a22216fc05b26d280282678ed2585b770588",
+                      "size": 1587676
+                    }
+                  }
+                ],
+                "patch": "patches/30",
+                "result": {
+                  "sha256": "9fa09342fdb4e259c5b2a540fcd36844bef59cfcb0c6ea454b4dfd015608c1fa",
+                  "size": 1590336
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level44",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level44",
+                    "original": {
+                      "sha256": "a705fe3233a402c4ec18313b8ee11005b53bad43fe05bbbe66f5bdc4bffdb282",
+                      "size": 1663596
+                    }
+                  }
+                ],
+                "patch": "patches/31",
+                "result": {
+                  "sha256": "a9e09eec1595708a713d418a4ff3f976dad10dab23155625c2f862da0a3b94ab",
+                  "size": 1668272
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level45",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level45",
+                    "original": {
+                      "sha256": "36e9e7ab6f505ca7fa33ff68a2f90bbcf0c4e9c1364f8d8992d54fce285f01b9",
+                      "size": 10384876
+                    }
+                  }
+                ],
+                "patch": "patches/32",
+                "result": {
+                  "sha256": "692b18998cc90d569b553362ba4b7a1fc864883a614ef6ba80ad791d53ccbb03",
+                  "size": 10386304
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level46",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level46",
+                    "original": {
+                      "sha256": "6fa1dbc725563a70d3421f87ec24391b58d25f9657d010e665743474710fd23a",
+                      "size": 12581544
+                    }
+                  }
+                ],
+                "patch": "patches/33",
+                "result": {
+                  "sha256": "f7b19e4902f70cc67ab616a1fe572dcccad03fa6bf83615d231826d185624779",
+                  "size": 12582976
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level47",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level47",
+                    "original": {
+                      "sha256": "e9fe8a056896338742544f191490aeda8460b7d6a83f5a20d82ade558d35f064",
+                      "size": 11740
+                    }
+                  }
+                ],
+                "patch": "patches/34",
+                "result": {
+                  "sha256": "06158b6270439eb0da92bdb1b0f5cc1f2b3b223411b7339f08f3c19a6d5ac205",
+                  "size": 13152
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level48",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level48",
+                    "original": {
+                      "sha256": "3ba63e240c96708a2c20730783bcbf3566c6bd9f339f7c580b56003e1d469eb6",
+                      "size": 11804
+                    }
+                  }
+                ],
+                "patch": "patches/35",
+                "result": {
+                  "sha256": "4495fc7a5b34993341c56d2a78fcbf69b67fb5dc444377523322af1e07c20cf2",
+                  "size": 13280
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level49",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level49",
+                    "original": {
+                      "sha256": "544857b149eab0b668a4527abfcb622e98efcca2e2f8001c7b6be475d5245cfc",
+                      "size": 15360
+                    }
+                  }
+                ],
+                "patch": "patches/36",
+                "result": {
+                  "sha256": "a211c0f8a3d81f6ea6e35e10d39d2fef91e5abcf08ffafdc328172cc85f00e26",
+                  "size": 19120
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level5",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level5",
+                    "original": {
+                      "sha256": "faab5885f9763d93ee8c947c036eecffc861a7c624aef0de6d68f59f4d290f0c",
+                      "size": 42014672
+                    }
+                  }
+                ],
+                "patch": "patches/37",
+                "result": {
+                  "sha256": "11a07d3479f9dc696120133531c540fb0cd930df1c4a9560d65fe04e844e11f7",
+                  "size": 42022496
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level7",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level7",
+                    "original": {
+                      "sha256": "85a4ffc7b0a1c865eeee7bad130a33c01a6da4cab8ca515fff492280e5c64a52",
+                      "size": 10240096
+                    }
+                  }
+                ],
+                "patch": "patches/38",
+                "result": {
+                  "sha256": "0e3212e8b504b5bc52a759475e535e4fb446c9026d235f6bb7387db5b1f72e16",
+                  "size": 10255120
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level8",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level8",
+                    "original": {
+                      "sha256": "dcb171fea77623d531a02de59dbaf3f4fbe6c47c24f56176958094706b7adaf0",
+                      "size": 6557376
+                    }
+                  }
+                ],
+                "patch": "patches/39",
+                "result": {
+                  "sha256": "6e2818a152ea334ba0d436ba39048970444e38eb30da4d60ee550f7d0b752fe8",
+                  "size": 6566480
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/level9",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/level9",
+                    "original": {
+                      "sha256": "b82b7f55fe594e98fa7870913254b04d1e4ad77ffb92d6b3e07d74d2a15e0f80",
+                      "size": 4040924
+                    }
+                  }
+                ],
+                "patch": "patches/40",
+                "result": {
+                  "sha256": "5ea5f37f3f99b96d8381c412cab4325f021185df915e180eed3d18f9bc061d2a",
+                  "size": 4044096
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/resources.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/resources.assets",
+                    "original": {
+                      "sha256": "a46f62f57b0804003d2a24e32d6553d91e85730b6481629ec3613b0298b7f006",
+                      "size": 14567624
+                    }
+                  }
+                ],
+                "patch": "patches/41",
+                "result": {
+                  "sha256": "960c2bf1a9d8588b3f2c85b85da3ad5708a62d6bc5666e242ce9652d78a3e1c1",
+                  "size": 14591920
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/sharedassets0.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/sharedassets0.assets",
+                    "original": {
+                      "sha256": "a138d80355e6096d14952d4e4f19ae214c9354eab8c2c4a9fc65f954d61d0e84",
+                      "size": 19708404
+                    }
+                  }
+                ],
+                "patch": "patches/42",
+                "result": {
+                  "sha256": "02ad8e882b5cbd6b3279abbe7a930ded8961c3e117d7aeb9ef5174ccca93dc7d",
+                  "size": 19720320
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/sharedassets1.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/sharedassets1.assets",
+                    "original": {
+                      "sha256": "2dbcded5cda6125b1d024e04a41bd569d1a05593987a212246cada3fd0236a19",
+                      "size": 10966784
+                    }
+                  }
+                ],
+                "patch": "patches/43",
+                "result": {
+                  "sha256": "bd5f0dc07aa4e10532709af6f2f224d9c6e77eeb4abe8f05f9a3631cea95b75f",
+                  "size": 10980400
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/sharedassets32.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/sharedassets32.assets",
+                    "original": {
+                      "sha256": "ae90160a96f73342849aa45d1fbd8604764e13f8ffc1c4f2dcf1903e69d4a8c5",
+                      "size": 3199892
+                    }
+                  }
+                ],
+                "patch": "patches/44",
+                "result": {
+                  "sha256": "c973d1ef335ad9616f3129cf03b15813f17cf03c29077c233ec43d98f515aa6b",
+                  "size": 3211824
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/sharedassets4.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/sharedassets4.assets",
+                    "original": {
+                      "sha256": "c0a35095f99e65b61e9e7215692f214aa1dbcf5c3c6cd30c878317c99c72ba6b",
+                      "size": 12676680
+                    }
+                  }
+                ],
+                "patch": "patches/45",
+                "result": {
+                  "sha256": "5020db02363c5c7c2c60d680ce1165fa24a828c63fe897b8f681e39963d19f65",
+                  "size": 12703680
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/sharedassets5.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/sharedassets5.assets",
+                    "original": {
+                      "sha256": "370e8b63ea09b136f82e347e1c87b7583d0fb3e06cb49cecc911546b872d45ba",
+                      "size": 4015880
+                    }
+                  }
+                ],
+                "patch": "patches/46",
+                "result": {
+                  "sha256": "2691b4911ffffaca95ed7924b0b7aed7afbd49dcc883d87a8638321f79d3d39f",
+                  "size": 4120096
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/sharedassets7.assets",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/sharedassets7.assets",
+                    "original": {
+                      "sha256": "fbe170e53c27e68657f641da2c1bdca19f69b2587bc2e951431626de1150b06c",
+                      "size": 4720096
+                    }
+                  }
+                ],
+                "patch": "patches/47",
+                "result": {
+                  "sha256": "ae30d8dbf56a04332a054a074283ea10ab033782fa179eea73578f82f0054569",
+                  "size": 4733712
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/il2cpp_data/Metadata/global-metadata.dat",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/il2cpp_data/Metadata/global-metadata.dat",
+                    "original": {
+                      "sha256": "ad90f73d44ef15dc53f0a547410a5d6ac9e3e78294140571599d6bd4a45a1060",
+                      "size": 11893540
+                    }
+                  }
+                ],
+                "patch": "patches/48",
+                "result": {
+                  "sha256": "d4a487397a989f9591e3e4bd1308e10840042379efc182948c746851e7b4d3bc",
+                  "size": 12480196
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/StreamingAssets/revelOS/departments.json",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/StreamingAssets/revelOS/departments.json",
+                    "original": {
+                      "sha256": "7b3c0cf9cbc8c5cdc04965d4cda807145a556efc48f843c9baf1b04448908413",
+                      "size": 2947
+                    }
+                  }
+                ],
+                "patch": "patches/49",
+                "result": {
+                  "sha256": "267264ca82b0b51653d2a5baddb4bd89f9c7207d47fc3eca7d2c403dfe098c06",
+                  "size": 3245
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/StreamingAssets/revelOS/enableWordList.txt",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/StreamingAssets/revelOS/enableWordList.txt",
+                    "original": {
+                      "sha256": "61ba1392a5b6199dd161fae7b483cd262fb8a88c0d49bd2c9ecb6753e755697f",
+                      "size": 1743327
+                    }
+                  }
+                ],
+                "patch": "patches/50",
+                "result": {
+                  "sha256": "e8cc713cd369e7835bf50ce585f282378cac5927bc08856cc95ccd80f19ce79c",
+                  "size": 1817572
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/StreamingAssets/revelOS/users.json",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/StreamingAssets/revelOS/users.json",
+                    "original": {
+                      "sha256": "52b56e526e79877c596542ad2051b4325dbe5c04a85a8b7acfbd684d74217ebe",
+                      "size": 20194
+                    }
+                  }
+                ],
+                "patch": "patches/51",
+                "result": {
+                  "sha256": "812927991c5dc08209895e15506e6368ae94a75818ca61141627d1b3baea0f3e",
+                  "size": 21309
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/StreamingAssets/aa/catalog.bin",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/StreamingAssets/aa/catalog.bin",
+                    "original": {
+                      "sha256": "8a8e7bd404413ec1db7299f55c99976b9c4d970a2d956773edb10616844fdb9e",
+                      "size": 28522
+                    }
+                  }
+                ],
+                "patch": "patches/52",
+                "result": {
+                  "sha256": "d0abc7d87f20cdfe98ab9580a853044c41350eb8548430c805e8d7cde3616b8c",
+                  "size": 28522
+                }
+              }
+            ]
+          },
+          {
+            "to": "Mik_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "Mik_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle",
+                    "original": {
+                      "sha256": "30145fadcad5365ca59a35c69c41bd647f3d756faa151cecf5224c45aa2b06e8",
+                      "size": 24256
+                    }
+                  }
+                ],
+                "patch": "patches/53",
+                "result": {
+                  "sha256": "cbf3aa3b0800a99d823f4d7306c1417d361c2b3a9d3e5d52ae35ce81799ff1d1",
+                  "size": 25602
+                }
+              }
+            ]
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "72d16aed648a48b732c018d46575b0b9a7eff887aa614f4e82e68c7086a0014d",
+        "size": 2537865,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/mik-ro-v1.0/mik-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:57:49.446689Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "yQoNgYjGvCpPxXgro+8jGEuVqlvD6NXvT4J9jHmxSO8FvO9PJlW5z34KuVQIub8RARUAW0HW7Ucg6IGM6TqxDg==",
-  "updated": "2026-12-31T10:57:31.5946723Z"
+  "signature": "Y+1clyfM2OhNJ93AxpnYhvCYDRHWjejpD+eTfB2yo0SaC2wxAl7Ap0Dk+R19fwJe2ZERLXMoPcBVPRWfnhv2BQ==",
+  "updated": "2026-12-31T10:57:49.8672773Z"
 }

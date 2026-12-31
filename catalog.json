@@ -659,9 +659,59 @@
       "released": {
         "1.0": "2026-12-31T10:54:40.1191131Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Cronos: The New Dawn este un survival horror third person în care călătorești între un viitor distrus și Polonia anilor ’80.\n\nMuniția este puțină, iar monștrii uciși trebuie arși repede, altfel alții îi absorb și devin mai puternici. Cauți resurse, îți plănuiești fiecare luptă și afli ce a nimicit omenirea.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "Cronos/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "2101960"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "cronos-the-new-dawn-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Cronos: The New Dawn",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "ae6e2f8ceac386a5e311b285fcd0683f634d791aa45555927d26084d60dd7de7",
+        "size": 369850,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/cronos-the-new-dawn-ro-v1.0/cronos-the-new-dawn-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:55:00.9042808Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "1rhozcAJqPe8xCfb2+7MbfncofYXDk0Gk0TpIxoqbj+OKwS1GYohCe+SuprMbvszCuyHDtLW0/iL5fXdsrrTDA==",
-  "updated": "2026-12-31T10:54:40.5365524Z"
+  "signature": "pROIdG32fy6WyT+dQ8mX6anW6UTY3ULQ76ZHlvZlm/Zn7i5DcQASIJsfiE6zsdSLs/H6nDUPKbEPVU6rYwunBw==",
+  "updated": "2026-12-31T10:55:01.3270207Z"
 }

@@ -2494,9 +2494,59 @@
       "released": {
         "1.0": "2026-12-31T10:58:28.8402556Z"
       }
+    },
+    {
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Phantom Blade Zero este un action RPG inspirat de filmele wuxia. Ești Soul, un războinic acuzat pe nedrept că și-a ucis maestrul, și mai ai 66 de zile de trăit.\n\nLupți rapid, cu eschive, contraatacuri și combo-uri ușor de învățat, folosind peste 30 de arme. Între lupte cauți pasaje ascunse și descoperi conspirația din spatele acuzației.",
+        "engine": "unreal",
+        "game": {
+          "executable": null,
+          "markers": [
+            "ProjectPBZ/Content/Paks"
+          ],
+          "stores": {
+            "steam": [
+              "4115450"
+            ]
+          },
+          "tested_builds": []
+        },
+        "id": "phantom-blade-zero-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Phantom Blade Zero",
+        "notes": [
+          "Lasă limba jocului pe engleză (English). Textul apare în română."
+        ],
+        "requires": [],
+        "schema": 1,
+        "steps": [
+          {
+            "from": "files/0",
+            "to": "ProjectPBZ/Content/Paks/~mods",
+            "type": "files"
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2026-12-31",
+        "version": "1.0"
+      },
+      "package": {
+        "sha256": "dbc1415130b36c5775a3875c67430747a7ab88ee369e424b74ef774e5709b7c2",
+        "size": 646317,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/phantom-blade-zero-ro-v1.0/phantom-blade-zero-ro-v1.0.zip"
+      },
+      "released": {
+        "1.0": "2026-12-31T10:58:52.1771258Z"
+      }
     }
   ],
   "schema": 1,
-  "signature": "rkYmELbPQyhtovc+rPeDUMzB9lIq2OZk53tzYxG0hWWER2olSFBjEZbo3d5UaGanm9SnySkVhbO9TU9ykjC1Cg==",
-  "updated": "2026-12-31T10:58:29.3493154Z"
+  "signature": "DZ0zgIFiiVNF7Ay7I3Z7rlcdEP5HFrHBKnnP/GAhpTg7bNbRKYpWlJ355tenX9z+xxAnodf9BOi5rouxh+s0CQ==",
+  "updated": "2026-12-31T10:58:52.6731385Z"
 }

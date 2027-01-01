@@ -14,7 +14,7 @@
         "components": [],
         "contact": "",
         "credits": [],
-        "description": "ROUTINE este un horror științifico-fantastic la persoana întâi, pe o bază lunară abandonată care arată ca viitorul imaginat în anii ’80.\n\nBaza a amuțit cu totul, iar tu cauți răspunsuri. Ce începe din curiozitate devine o luptă pentru supraviețuire, față în față cu un dușman convins că adevăratul pericol ești tu. Treci prin locuințe care se degradează, stații de tramvai și un mall părăsit, iar fiecare descoperire duce spre întrebări mai adânci despre ce s-a petrecut înainte să ajungi.\n\nNimic nu îți arată drumul. Încetinești, observi și citești datele găsite ca să afli pe unde mergi mai departe. Te ajută C.A.T., unealta ta de cosmonaut, cu care accesezi terminale, te orientezi și găsești indicii. Când apare pericolul, fugi, te ascunzi sau, în ultimă instanță, încerci să te aperi cu ea.",
+        "description": "ROUTINE este un horror sci-fi first person pe o bază lunară abandonată, care arată ca viitorul imaginat în anii ’80.\n\nJocul nu îți arată drumul: explorezi, citești datele găsite și îți dai seama pe unde să mergi. Când apare pericolul, fugi sau te ascunzi, iar ca ultimă soluție te aperi cu C.A.T., unealta ta de cosmonaut.",
         "engine": "unreal",
         "game": {
           "executable": null,
@@ -46,7 +46,10 @@
         ],
         "translated": [
           "Meniuri",
-          "subtitrări"
+          "Subtitrări",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
         ],
         "translator": "VonMitza",
         "updated": "2026-12-30",
@@ -68,7 +71,7 @@
         "components": [],
         "contact": "",
         "credits": [],
-        "description": "Life is Strange 2 este un joc de aventură despre doi frați care fug de acasă. După un incident tragic, Sean și Daniel Diaz pornesc la drum spre Puerto Lobos, în Mexic, pentru a găsi siguranță.\n\nDrumul lor îi poartă prin locuri precum Seattle, Portland sau California, trecând prin benzinării, păduri și case abandonate. Pe parcurs, Daniel descoperă că are o nouă putere telekinetică, iar Sean trebuie să îi asigure adăpost și să îi învețe ce este bine și ce este rău. În această călătorie plină de pericole, vei întâlni oameni noi și vei trece prin momente de prietenie și uimire.\n\nTu alegi regulile după care trăiesc și decizi dacă puterea lui Daniel trebuie păstrată secretă sau folosită pentru a ajuta. Deciziile tale vor modela destinul fraților Diaz și al tuturor celor pe care îi întâlnești pe drum. Vei experimenta o poveste emoționantă, vizualizată prin texturi pictate de mână și însoțită de o coloană sonoră originală.",
+        "description": "Life is Strange 2 este un joc de aventură axat pe story, despre doi frați care fug de acasă după un incident tragic.\n\nEști Sean și ai grijă de fratele tău mai mic, Daniel, care poate mișca obiecte cu mintea. Pe drumul lung spre Mexic, alegerile tale decid ce se întâmplă cu voi și cu oamenii pe care îi întâlniți.",
         "engine": "unreal",
         "game": {
           "executable": null,
@@ -98,7 +101,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-30",
         "version": "1.3"
@@ -122,7 +132,7 @@
         "components": [],
         "contact": "",
         "credits": [],
-        "description": "Ai visat vreodată să fii supererou? Chris, un băiat de 9 ani cu o imaginație uriașă, evadează din realitate ca Captain Spirit, eroul inventat de el.\n\nPovestea se petrece în universul Life is Strange și este făcută de echipa din spatele primului joc. Te întorci în copilărie alături de Chris și vezi lumea prin ochii lui, acolo unde lucrurile obișnuite se transformă în aventuri fantastice. Este o poveste caldă și emoționantă, dar are și momente cu limbaj și teme pentru maturi.\n\nJoci atât ca Chris, cât și ca supereroul din el. Duci la capăt misiunile lui Captain Spirit, cauți secretele ascunse și iei decizii care contează. Unele dintre alegerile și acțiunile tale se leagă de ce vei trăi în Life is Strange 2, așa că aici poți începe drumul.",
+        "description": "The Awesome Adventures of Captain Spirit este un joc axat pe story din universul Life is Strange, despre un băiat de 9 ani care visează să fie supererou.\n\nEști Chris, iar în imaginația ta devii Captain Spirit. Faci misiuni, cauți secrete și iei decizii, unele legate de Life is Strange 2. Jocul conține limbaj și teme pentru maturi.",
         "engine": "unreal",
         "game": {
           "executable": null,
@@ -152,7 +162,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-30",
         "version": "1.1"
@@ -219,7 +236,13 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -458,7 +481,11 @@
             ]
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Dialoguri",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.3"
@@ -514,7 +541,13 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -570,7 +603,12 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -624,7 +662,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Obiective",
+          "Documente",
+          "Tutoriale",
+          "Texturi"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -678,7 +723,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -732,7 +784,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -786,7 +845,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.3"
@@ -2030,7 +2096,12 @@
             ]
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -2084,7 +2155,12 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -2158,7 +2234,13 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -2212,7 +2294,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -2266,7 +2355,12 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Dialoguri",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.2"
@@ -2337,7 +2431,12 @@
             ]
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Dialoguri",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -2391,7 +2490,12 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -2445,7 +2549,14 @@
             "type": "files"
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0"
@@ -2540,7 +2651,14 @@
             ]
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0.1"
@@ -2633,7 +2751,11 @@
             ]
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Dialoguri",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2026-12-31",
         "version": "1.0.1"
@@ -2775,7 +2897,14 @@
             ]
           }
         ],
-        "translated": [],
+        "translated": [
+          "Meniuri",
+          "Subtitrări",
+          "Dialoguri",
+          "Obiective",
+          "Documente",
+          "Tutoriale"
+        ],
         "translator": "VonMitza",
         "updated": "2027-01-01",
         "version": "1.2"
@@ -2796,8 +2925,8 @@
     }
   ],
   "schema": 1,
-  "signature": "5oxiJnQsj+834W7TUemKnjYuITmGthqXJN6nX7hM06OMi+92xJdrJQzCBIzfRje6Pfnc7vs6Hz1iTHd6J7MfDQ==",
-  "updated": "2027-01-01T22:36:46.1449873Z",
+  "signature": "maCFOMcrKLYd28irEoU5MEzbs81Bz9E2U84szrzQq6WHFwYrfptoaM1zGc0BxFtCRbBzZ/aUx8M9stpcvqtqCg==",
+  "updated": "2027-01-01T22:53:29.5886686Z",
   "withdrawn": [
     {
       "date": "2026-12-31T18:03:29.4076911Z",

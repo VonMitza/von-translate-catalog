@@ -2779,7 +2779,14 @@
         "1.1": "db541886e244085351afad2a997b32a186f70afae9de64b258b95d97c25725af"
       },
       "manifest": {
-        "changelog": [],
+        "changelog": [
+          {
+            "changes": [
+              "Corecturi generale."
+            ],
+            "version": "1.2"
+          }
+        ],
         "components": [],
         "contact": "",
         "credits": [],
@@ -2925,8 +2932,8 @@
     }
   ],
   "schema": 1,
-  "signature": "maCFOMcrKLYd28irEoU5MEzbs81Bz9E2U84szrzQq6WHFwYrfptoaM1zGc0BxFtCRbBzZ/aUx8M9stpcvqtqCg==",
-  "updated": "2027-01-01T22:53:29.5886686Z",
+  "signature": "bR/ns7S6qmUnICcSoraieJz5OnoOft7Ug9mbm56ZTiw/gHRsPkCTtyqc7MvCBvTAxq+STZZfx92xfF8cOdLzDg==",
+  "updated": "2027-01-01T22:54:24.9798237Z",
   "withdrawn": [
     {
       "date": "2026-12-31T18:03:29.4076911Z",

@@ -716,138 +716,6 @@
         "components": [],
         "contact": "",
         "credits": [],
-        "description": "Detroit: Become Human este un joc axat pe story în care alegerile tale chiar contează. În 2038, androizii muncesc pentru oameni, până când unii încep să simtă.\n\nJoci pe rând cu trei androizi: Kara, Connor și Markus. Deciziile tale schimbă soarta lor și a orașului. Oricare dintre ei poate muri, dar povestea merge mai departe.",
-        "engine": "other",
-        "game": {
-          "executable": null,
-          "markers": [
-            "BigFile_PC.idx",
-            "BigFile_PC.dep"
-          ],
-          "stores": {
-            "steam": [
-              "1222140"
-            ]
-          },
-          "tested_builds": []
-        },
-        "id": "detroit-become-human-ro",
-        "language": "ro-RO",
-        "license": "",
-        "name": "Detroit: Become Human",
-        "notes": [
-          "În joc, la Options, alege ENG ca limbă a textului (Text Language). Textul apare în română.",
-          "Vocile rămân cele originale."
-        ],
-        "requires": [],
-        "schema": 2,
-        "steps": [
-          {
-            "to": "BigFile_PC.idx",
-            "type": "patch",
-            "variants": [
-              {
-                "from": [
-                  {
-                    "file": "BigFile_PC.idx",
-                    "original": {
-                      "sha256": "e1a97a33ae8c9e651266dc2370aa5e18b64db697bc83b77f16c84031b62c36a4",
-                      "size": 10465049
-                    }
-                  }
-                ],
-                "patch": "patches/0",
-                "result": {
-                  "sha256": "305bdc6c479b2b210f75010e29174f13990865063143f0a8f65fae1602612d12",
-                  "size": 10465049
-                }
-              }
-            ]
-          },
-          {
-            "to": "BigFile_PC.d30",
-            "type": "patch",
-            "variants": [
-              {
-                "from": [
-                  {
-                    "file": "BigFile_PC.d11",
-                    "original": {
-                      "parts": [
-                        {
-                          "offset": 907991040,
-                          "sha256": "16444754cc3263a2539741dcd45c8d7624e899c279fd9f801c984c1f2221f097",
-                          "size": 162374
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "file": "BigFile_PC.d19",
-                    "original": {
-                      "parts": [
-                        {
-                          "offset": 1441243136,
-                          "sha256": "2cbae1052ea0163c8ec8e11aaea9ae2618f0d6f51c56364870279283bb270595",
-                          "size": 360237
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "file": "BigFile_PC.d18",
-                    "original": {
-                      "parts": [
-                        {
-                          "offset": 2117390336,
-                          "sha256": "9513f947d49224b8c6360ab08c43c47239f3ceb852e8ee782ec09b789bd43e32",
-                          "size": 66281
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "file": "BigFile_PC.d28",
-                    "original": {
-                      "parts": [
-                        {
-                          "offset": 2122387456,
-                          "sha256": "df9f5373f2d5a9cc78177e0f32a93ea647b707502ea7059086f0764e95d8485e",
-                          "size": 2767575
-                        }
-                      ]
-                    }
-                  }
-                ],
-                "patch": "patches/1",
-                "result": {
-                  "sha256": "2a9fa7daeb5a23298d1d4ae58144d5dad5f81076ed9dcd52f38710187abf5fdd",
-                  "size": 78768128
-                }
-              }
-            ]
-          }
-        ],
-        "translated": [],
-        "translator": "VonMitza",
-        "updated": "2026-12-31",
-        "version": "1.1"
-      },
-      "package": {
-        "sha256": "db541886e244085351afad2a997b32a186f70afae9de64b258b95d97c25725af",
-        "size": 13570015,
-        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/detroit-become-human-ro-v1.1/detroit-become-human-ro-v1.1.zip"
-      },
-      "released": {
-        "1.1": "2026-12-31T10:56:56.0161239Z"
-      }
-    },
-    {
-      "manifest": {
-        "changelog": [],
-        "components": [],
-        "contact": "",
-        "credits": [],
         "description": "Life is Strange Remastered este un joc de aventură axat pe story, în care poți da timpul înapoi.\n\nEști Max, elevă pasionată de fotografie, și cauți împreună cu prietena ta Chloe o fată dispărută din Arcadia Bay. Poți schimba ce tocmai s-a întâmplat, dar orice schimbare are urmări. Versiunea Remastered are grafica și animațiile refăcute.",
         "engine": "unreal",
         "game": {
@@ -2699,11 +2567,153 @@
         "1.0": "2026-12-31T10:58:15.7165157Z",
         "1.0.1": "2026-12-31T18:14:06.8011668Z"
       }
+    },
+    {
+      "hashes": {
+        "1.1": "db541886e244085351afad2a997b32a186f70afae9de64b258b95d97c25725af"
+      },
+      "manifest": {
+        "changelog": [],
+        "components": [],
+        "contact": "",
+        "credits": [],
+        "description": "Detroit: Become Human este un joc axat pe story în care alegerile tale chiar contează. În 2038, androizii muncesc pentru oameni, până când unii încep să simtă.\n\nJoci pe rând cu trei androizi: Kara, Connor și Markus. Deciziile tale schimbă soarta lor și a orașului. Oricare dintre ei poate muri, dar povestea merge mai departe.",
+        "engine": "other",
+        "game": {
+          "executable": null,
+          "markers": [
+            "BigFile_PC.idx",
+            "BigFile_PC.dep"
+          ],
+          "stores": {
+            "steam": [
+              "1222140"
+            ]
+          },
+          "tested_builds": [
+            "12158144"
+          ]
+        },
+        "id": "detroit-become-human-ro",
+        "language": "ro-RO",
+        "license": "",
+        "name": "Detroit: Become Human",
+        "notes": [
+          "În joc, la Options, alege ENG ca limbă a textului (Text Language). Textul apare în română.",
+          "Vocile rămân cele originale."
+        ],
+        "requires": [],
+        "schema": 2,
+        "steps": [
+          {
+            "to": "BigFile_PC.idx",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "BigFile_PC.idx",
+                    "original": {
+                      "sha256": "e1a97a33ae8c9e651266dc2370aa5e18b64db697bc83b77f16c84031b62c36a4",
+                      "size": 10465049
+                    }
+                  }
+                ],
+                "patch": "patches/0",
+                "result": {
+                  "sha256": "305bdc6c479b2b210f75010e29174f13990865063143f0a8f65fae1602612d12",
+                  "size": 10465049
+                }
+              }
+            ]
+          },
+          {
+            "to": "BigFile_PC.d30",
+            "type": "patch",
+            "variants": [
+              {
+                "from": [
+                  {
+                    "file": "BigFile_PC.d11",
+                    "original": {
+                      "parts": [
+                        {
+                          "offset": 907991040,
+                          "sha256": "16444754cc3263a2539741dcd45c8d7624e899c279fd9f801c984c1f2221f097",
+                          "size": 162374
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "file": "BigFile_PC.d19",
+                    "original": {
+                      "parts": [
+                        {
+                          "offset": 1441243136,
+                          "sha256": "2cbae1052ea0163c8ec8e11aaea9ae2618f0d6f51c56364870279283bb270595",
+                          "size": 360237
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "file": "BigFile_PC.d18",
+                    "original": {
+                      "parts": [
+                        {
+                          "offset": 2117390336,
+                          "sha256": "9513f947d49224b8c6360ab08c43c47239f3ceb852e8ee782ec09b789bd43e32",
+                          "size": 66281
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "file": "BigFile_PC.d28",
+                    "original": {
+                      "parts": [
+                        {
+                          "offset": 2122387456,
+                          "sha256": "df9f5373f2d5a9cc78177e0f32a93ea647b707502ea7059086f0764e95d8485e",
+                          "size": 2767575
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "patch": "patches/1",
+                "result": {
+                  "sha256": "2a9fa7daeb5a23298d1d4ae58144d5dad5f81076ed9dcd52f38710187abf5fdd",
+                  "size": 78768128
+                }
+              }
+            ]
+          }
+        ],
+        "translated": [],
+        "translator": "VonMitza",
+        "updated": "2027-01-01",
+        "version": "1.2"
+      },
+      "package": {
+        "sha256": "c4a5a4d6183e97382e1efb8abe15e038568b2fa27e90ccbf439ff6ed4fe3e19a",
+        "size": 13570016,
+        "url": "https://github.com/VonMitza/von-translate-catalog/releases/download/detroit-become-human-ro-v1.2/detroit-become-human-ro-v1.2.zip"
+      },
+      "released": {
+        "1.1": "2026-12-31T10:56:56.0161239Z",
+        "1.2": "2027-01-01T22:33:36.3633104Z"
+      },
+      "steam_images": {
+        "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/library_600x900.jpg?t=1667468479",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/library_hero.jpg?t=1667468479"
+      }
     }
   ],
   "schema": 1,
-  "signature": "Dgc2kcgf+mqbTl+Sb6G/24NU5zQGFfaZqCamhNiVO0dsTKSTpWiXakX/zMeDm5mlGOV/LebJV5/FTnf5yMJuAg==",
-  "updated": "2026-12-31T18:14:07.4545246Z",
+  "signature": "HdkZqxq1EhW8rBI5AQt9Tv0/CC1EOGDi1K2/6eYErpVLp2eUetQnp2hQZOAZBhzgbq7nB3UciVX6H3rokv+xBA==",
+  "updated": "2027-01-01T22:33:36.8745964Z",
   "withdrawn": [
     {
       "date": "2026-12-31T18:03:29.4076911Z",
